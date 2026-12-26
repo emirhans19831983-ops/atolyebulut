@@ -1,0 +1,6 @@
+{
+  "name": "AtölyeBulut",
+  "description": "İş emri, hammadde stok, tezgâh kapasitesi ve teslimat süreçlerini tek merkezden yöneten atölye bulut paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
